@@ -1,0 +1,42 @@
+body{
+    font-family: 'Times New Roman', serif;
+}
+
+table{
+    margin: auto;
+}
+
+textarea{
+    width: 250px;
+    height: 100px;
+}
+
+td{
+    padding: 2px;
+}
+
+h2, #darah{
+    text-align: center;
+}
+
+.container{
+    width: 800px;
+    margin: 20px auto;
+}
+
+.button{
+    text-align: center;
+    margin-top: 10px;
+}
+
+.textbox{
+    width: 250px;
+}
+
+.minibox{
+    width: 60px;
+}
+
+.datebox{
+    width: 100px;
+}
